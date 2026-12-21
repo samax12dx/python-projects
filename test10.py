@@ -1,0 +1,13 @@
+sales =(100, 200,100, 300,200, 400)
+x=set(sales)
+print("set", x)
+l=len(x)
+print("length", l)
+y=list(x)
+print("list", y)
+y.append(500) 
+print(y[0])
+print(y[-1])
+S=300 in y 
+print(S)
+print(y)
